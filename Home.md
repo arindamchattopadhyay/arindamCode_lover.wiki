@@ -1,9 +1,8 @@
 # **Hii Everyone!! Hope you are well in this pandemic.**
 
-I am Arindam Chattopadhyay from Kolkata. I am an IT graduate from Maulana Abul Kalam Azad University of Technology.
-**Some of my random works:-- **
+I am Arindam Chattopadhyay from Kolkata. I am an IT graduate from the Maulana Abul Kalam Azad University of Technology.
 
- * [Introducing Me](https://github.com/arindamchattopadhyay/arindamCode_lover)
+ * [My 4-year engineering in a nutshell](https://github.com/arindamchattopadhyay/arindamCode_lover)
 
 **Some of my CP submits:--**
 * [Codechef](https://github.com/arindamchattopadhyay/Codechef_Submits)
